@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+@custom-variant data-active (&[data-state="active"]);
+@custom-variant data-open (&[data-state="open"]);
+@custom-variant data-closed (&[data-state="closed"]);
+@custom-variant data-horizontal (&[data-orientation="horizontal"]);
+@custom-variant data-vertical (&[data-orientation="vertical"]);
+
+@theme inline {
+  --font-sans: "Inter Variable", "Segoe UI", sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.65rem;
+  --background: #101112;
+  --foreground: #f2f3f3;
+  --card: #161819;
+  --card-foreground: #f2f3f3;
+  --popover: #1b1e1f;
+  --popover-foreground: #f2f3f3;
+  --primary: #69d7ae;
+  --primary-foreground: #09251a;
+  --secondary: #25282a;
+  --secondary-foreground: #f0f1f1;
+  --muted: #202324;
+  --muted-foreground: #979fa1;
+  --accent: #262a2c;
+  --accent-foreground: #f2f3f3;
+  --destructive: #f07878;
+  --border: #2a2e30;
+  --input: #343a3c;
+  --ring: #69d7ae;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply m-0 bg-background text-foreground antialiased;
+    min-width: 360px;
+    font-feature-settings: "cv11", "ss01";
+  }
+  button,
+  a,
+  input {
+    -webkit-tap-highlight-color: transparent;
+  }
+  button,
+  [role="tab"] {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  ::selection {
+    background: #69d7ae40;
+  }
+}
+
+.metric-value {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.055em;
+}
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+.quiet-grid {
+  background-image:
+    linear-gradient(#ffffff03 1px, transparent 1px),
+    linear-gradient(90deg, #ffffff03 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+.chart-line {
+  filter: drop-shadow(0 2px 6px #69d7ae20);
+}
+.thin-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #3a4242 transparent;
+}

@@ -1,0 +1,2941 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/AoV-IndeX/avix-data",
+  "revision": "0356594ce912f008cd08ccafd9e92a451f3717cc",
+  "matching": {
+    "trim": true,
+    "comparison": "OrdinalIgnoreCase",
+    "scope": "whole-string"
+  },
+  "coverage": {
+    "categories": {
+      "heroes": {
+        "matchedEntityIds": 131,
+        "translatedEntityIds": 5,
+        "identityEntityIds": 126,
+        "excludedEntityIds": 0
+      },
+      "equipments": {
+        "matchedEntityIds": 125,
+        "translatedEntityIds": 125,
+        "identityEntityIds": 0,
+        "excludedEntityIds": 0
+      },
+      "arcanas": {
+        "matchedEntityIds": 30,
+        "translatedEntityIds": 27,
+        "identityEntityIds": 0,
+        "excludedEntityIds": 3
+      },
+      "talents": {
+        "matchedEntityIds": 10,
+        "translatedEntityIds": 10,
+        "identityEntityIds": 0,
+        "excludedEntityIds": 0
+      }
+    },
+    "runtimeTerms": 167,
+    "identityNames": 126,
+    "excludedEnglishNames": 2
+  },
+  "sources": [
+    {
+      "category": "heroes",
+      "locale": "en",
+      "url": "https://raw.githubusercontent.com/AoV-IndeX/avix-data/0356594ce912f008cd08ccafd9e92a451f3717cc/distribution/data/en/heroes.json",
+      "sha256": "45e70911d3cf0f2b000ccb18ca93173a6e3763c9ca745a8d30cbba5116933700"
+    },
+    {
+      "category": "heroes",
+      "locale": "vi",
+      "url": "https://raw.githubusercontent.com/AoV-IndeX/avix-data/0356594ce912f008cd08ccafd9e92a451f3717cc/distribution/data/vi/heroes.json",
+      "sha256": "40b5d22d3cdf187f780823d6e3d18e9abb5f09938941fbd3eef527bfe1ee6a9d"
+    },
+    {
+      "category": "equipments",
+      "locale": "en",
+      "url": "https://raw.githubusercontent.com/AoV-IndeX/avix-data/0356594ce912f008cd08ccafd9e92a451f3717cc/distribution/data/en/equipments.json",
+      "sha256": "3bbb7acdcc8a0a7b0ebe0f71a78f2f67f4ea116b67165ca98ea4f6749fddecda"
+    },
+    {
+      "category": "equipments",
+      "locale": "vi",
+      "url": "https://raw.githubusercontent.com/AoV-IndeX/avix-data/0356594ce912f008cd08ccafd9e92a451f3717cc/distribution/data/vi/equipments.json",
+      "sha256": "76c7d91d1f4e161566176355ca948111e9a0334ad99c2613e4dd04d36df7329c"
+    },
+    {
+      "category": "arcanas",
+      "locale": "en",
+      "url": "https://raw.githubusercontent.com/AoV-IndeX/avix-data/0356594ce912f008cd08ccafd9e92a451f3717cc/distribution/data/en/arcanas.json",
+      "sha256": "b30086b4acb20dcad3baba6cb0d83acf6df4f85c55e98f4e2d03b6aee3c3c679"
+    },
+    {
+      "category": "arcanas",
+      "locale": "vi",
+      "url": "https://raw.githubusercontent.com/AoV-IndeX/avix-data/0356594ce912f008cd08ccafd9e92a451f3717cc/distribution/data/vi/arcanas.json",
+      "sha256": "703a6936cfb5ae059c58de7989a5ffdb5cb8644bdfe77b8ce208c4ea82c2ec3b"
+    },
+    {
+      "category": "talents",
+      "locale": "en",
+      "url": "https://raw.githubusercontent.com/AoV-IndeX/avix-data/0356594ce912f008cd08ccafd9e92a451f3717cc/distribution/data/en/talents.json",
+      "sha256": "be689a3a82b9222b4ad8e7f269855be16985723ecd3914b34b8f5ed3be60fafc"
+    },
+    {
+      "category": "talents",
+      "locale": "vi",
+      "url": "https://raw.githubusercontent.com/AoV-IndeX/avix-data/0356594ce912f008cd08ccafd9e92a451f3717cc/distribution/data/vi/talents.json",
+      "sha256": "cb0ebad3f72e77b9162023f4953afb2ee74545594757deaf420efe8eedabb9b2"
+    }
+  ],
+  "editorialCorrections": [
+    {
+      "category": "equipments",
+      "id": "frostys-revenge",
+      "sourceVietnamese": "Trương Băng",
+      "vietnamese": "Trượng băng",
+      "reason": "Project-authored spelling correction agreed during Vietnamese terminology integration.",
+      "reference": "https://raw.githubusercontent.com/MLuc24/lien-quan-data/d1e0292ea6747e2a887ef132112c6951072679de/data/items.json"
+    }
+  ],
+  "exclusions": [
+    {
+      "english": "Assassin",
+      "reason": "This English label also identifies the hero class in the native UI.",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "purple_assassin",
+          "english": "Assassin",
+          "vietnamese": "CVL / Tốc Chạy"
+        }
+      ]
+    },
+    {
+      "english": "Crusader",
+      "reason": "Distinct entity IDs give this English name different Vietnamese names.",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "purple_crusader",
+          "english": "Crusader",
+          "vietnamese": "Hút Máu / Giáp Phép"
+        },
+        {
+          "category": "arcanas",
+          "id": "teal_crusader",
+          "english": "Crusader",
+          "vietnamese": "Giáp / Giáp Phép / GHC"
+        }
+      ]
+    }
+  ],
+  "identityPairs": [
+    {
+      "english": "Airi",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "airi"
+        }
+      ]
+    },
+    {
+      "english": "Aleister",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "aleister"
+        }
+      ]
+    },
+    {
+      "english": "Alice",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "alice"
+        }
+      ]
+    },
+    {
+      "english": "Allain",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "allain"
+        }
+      ]
+    },
+    {
+      "english": "Amily",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "amily"
+        }
+      ]
+    },
+    {
+      "english": "Annette",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "annette"
+        }
+      ]
+    },
+    {
+      "english": "Aoi",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "aoi"
+        }
+      ]
+    },
+    {
+      "english": "Arduin",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "arduin"
+        }
+      ]
+    },
+    {
+      "english": "Arthur",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "arthur"
+        }
+      ]
+    },
+    {
+      "english": "Arum",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "arum"
+        }
+      ]
+    },
+    {
+      "english": "Astrid",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "astrid"
+        }
+      ]
+    },
+    {
+      "english": "Ata",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "ata"
+        }
+      ]
+    },
+    {
+      "english": "Aya",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "aya"
+        }
+      ]
+    },
+    {
+      "english": "Azzen'Ka",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "azzenka"
+        }
+      ]
+    },
+    {
+      "english": "Baldum",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "baldum"
+        }
+      ]
+    },
+    {
+      "english": "Bijan",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "bijan"
+        }
+      ]
+    },
+    {
+      "english": "Billow",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "billow"
+        }
+      ]
+    },
+    {
+      "english": "Biron",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "biron"
+        }
+      ]
+    },
+    {
+      "english": "Bolt Baron",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "bolt-baron"
+        }
+      ]
+    },
+    {
+      "english": "Bonnie",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "bonnie"
+        }
+      ]
+    },
+    {
+      "english": "Bright",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "bright"
+        }
+      ]
+    },
+    {
+      "english": "Butterfly",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "butterfly"
+        }
+      ]
+    },
+    {
+      "english": "Capheny",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "capheny"
+        }
+      ]
+    },
+    {
+      "english": "Celica",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "celica"
+        }
+      ]
+    },
+    {
+      "english": "Charlotte",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "charlotte"
+        }
+      ]
+    },
+    {
+      "english": "Chaugnar",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "chaugnar"
+        }
+      ]
+    },
+    {
+      "english": "Cresht",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "cresht"
+        }
+      ]
+    },
+    {
+      "english": "D'Arcy",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "darcy"
+        }
+      ]
+    },
+    {
+      "english": "Dextra",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "dextra"
+        }
+      ]
+    },
+    {
+      "english": "Dirak",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "dirak"
+        }
+      ]
+    },
+    {
+      "english": "Dolia",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "dolia"
+        }
+      ]
+    },
+    {
+      "english": "Dyadia",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "dyadia"
+        }
+      ]
+    },
+    {
+      "english": "Edras",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "edras"
+        }
+      ]
+    },
+    {
+      "english": "Eland'orr",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "elandorr"
+        }
+      ]
+    },
+    {
+      "english": "Elsu",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "elsu"
+        }
+      ]
+    },
+    {
+      "english": "Enzo",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "enzo"
+        }
+      ]
+    },
+    {
+      "english": "Erin",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "erin"
+        }
+      ]
+    },
+    {
+      "english": "Errol",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "errol"
+        }
+      ]
+    },
+    {
+      "english": "Evita",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "evita"
+        }
+      ]
+    },
+    {
+      "english": "Fennik",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "fennik"
+        }
+      ]
+    },
+    {
+      "english": "Florentino",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "florentino"
+        }
+      ]
+    },
+    {
+      "english": "Gildur",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "gildur"
+        }
+      ]
+    },
+    {
+      "english": "Goverra",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "goverra"
+        }
+      ]
+    },
+    {
+      "english": "Grakk",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "grakk"
+        }
+      ]
+    },
+    {
+      "english": "Hayate",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "hayate"
+        }
+      ]
+    },
+    {
+      "english": "Heino",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "heino"
+        }
+      ]
+    },
+    {
+      "english": "Helen",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "helen"
+        }
+      ]
+    },
+    {
+      "english": "Iggy",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "iggy"
+        }
+      ]
+    },
+    {
+      "english": "Ignis",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "ignis"
+        }
+      ]
+    },
+    {
+      "english": "Ilumia",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "ilumia"
+        }
+      ]
+    },
+    {
+      "english": "Ishar",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "ishar"
+        }
+      ]
+    },
+    {
+      "english": "Jinna",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "jinna"
+        }
+      ]
+    },
+    {
+      "english": "Kahlii",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "kahlii"
+        }
+      ]
+    },
+    {
+      "english": "Kaine",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "kaine"
+        }
+      ]
+    },
+    {
+      "english": "Keera",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "keera"
+        }
+      ]
+    },
+    {
+      "english": "Kil'groth",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "kilgroth"
+        }
+      ]
+    },
+    {
+      "english": "Kriknak",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "kriknak"
+        }
+      ]
+    },
+    {
+      "english": "Krixi",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "krixi"
+        }
+      ]
+    },
+    {
+      "english": "Krizzix",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "krizzix"
+        }
+      ]
+    },
+    {
+      "english": "Lauriel",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "lauriel"
+        }
+      ]
+    },
+    {
+      "english": "Laville",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "laville"
+        }
+      ]
+    },
+    {
+      "english": "Liliana",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "liliana"
+        }
+      ]
+    },
+    {
+      "english": "Lindis",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "lindis"
+        }
+      ]
+    },
+    {
+      "english": "Lorion",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "lorion"
+        }
+      ]
+    },
+    {
+      "english": "Lubu",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "lubu"
+        }
+      ]
+    },
+    {
+      "english": "Lumburr",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "lumburr"
+        }
+      ]
+    },
+    {
+      "english": "Maloch",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "maloch"
+        }
+      ]
+    },
+    {
+      "english": "Marja",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "marja"
+        }
+      ]
+    },
+    {
+      "english": "Max",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "max"
+        }
+      ]
+    },
+    {
+      "english": "Mganga",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "mganga"
+        }
+      ]
+    },
+    {
+      "english": "Mina",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "mina"
+        }
+      ]
+    },
+    {
+      "english": "Ming",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "ming"
+        }
+      ]
+    },
+    {
+      "english": "Moren",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "moren"
+        }
+      ]
+    },
+    {
+      "english": "Murad",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "murad"
+        }
+      ]
+    },
+    {
+      "english": "Nakroth",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "nakroth"
+        }
+      ]
+    },
+    {
+      "english": "Natalya",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "natalya"
+        }
+      ]
+    },
+    {
+      "english": "Omega",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "omega"
+        }
+      ]
+    },
+    {
+      "english": "Omen",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "omen"
+        }
+      ]
+    },
+    {
+      "english": "Ormarr",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "ormarr"
+        }
+      ]
+    },
+    {
+      "english": "Oswin",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "oswin"
+        }
+      ]
+    },
+    {
+      "english": "Paine",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "paine"
+        }
+      ]
+    },
+    {
+      "english": "Preyta",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "preyta"
+        }
+      ]
+    },
+    {
+      "english": "Qi",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "qi"
+        }
+      ]
+    },
+    {
+      "english": "Quillen",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "quillen"
+        }
+      ]
+    },
+    {
+      "english": "Raz",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "raz"
+        }
+      ]
+    },
+    {
+      "english": "Richter",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "richter"
+        }
+      ]
+    },
+    {
+      "english": "Rouie",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "rouie"
+        }
+      ]
+    },
+    {
+      "english": "Rourke",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "rourke"
+        }
+      ]
+    },
+    {
+      "english": "Roxie",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "roxie"
+        }
+      ]
+    },
+    {
+      "english": "Ryoma",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "ryoma"
+        }
+      ]
+    },
+    {
+      "english": "Sephera",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "sephera"
+        }
+      ]
+    },
+    {
+      "english": "Sinestrea",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "sinestrea"
+        }
+      ]
+    },
+    {
+      "english": "Skud",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "skud"
+        }
+      ]
+    },
+    {
+      "english": "Slimz",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "slimz"
+        }
+      ]
+    },
+    {
+      "english": "Stuart",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "stuart"
+        }
+      ]
+    },
+    {
+      "english": "Superman",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "superman"
+        }
+      ]
+    },
+    {
+      "english": "Taara",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "taara"
+        }
+      ]
+    },
+    {
+      "english": "Tachi",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "tachi"
+        }
+      ]
+    },
+    {
+      "english": "Tamyn",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "tamyn"
+        }
+      ]
+    },
+    {
+      "english": "Teemee",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "teemee"
+        }
+      ]
+    },
+    {
+      "english": "Tel'annas",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "telannas"
+        }
+      ]
+    },
+    {
+      "english": "Terri",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "terri"
+        }
+      ]
+    },
+    {
+      "english": "Thane",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "thane"
+        }
+      ]
+    },
+    {
+      "english": "The Flash",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "the-flash"
+        }
+      ]
+    },
+    {
+      "english": "Thorne",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "thorne"
+        }
+      ]
+    },
+    {
+      "english": "Toro",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "toro"
+        }
+      ]
+    },
+    {
+      "english": "Tulen",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "tulen"
+        }
+      ]
+    },
+    {
+      "english": "Valhein",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "valhein"
+        }
+      ]
+    },
+    {
+      "english": "Veera",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "veera"
+        }
+      ]
+    },
+    {
+      "english": "Veres",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "veres"
+        }
+      ]
+    },
+    {
+      "english": "Violet",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "violet"
+        }
+      ]
+    },
+    {
+      "english": "Volkath",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "volkath"
+        }
+      ]
+    },
+    {
+      "english": "Wiro",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "wiro"
+        }
+      ]
+    },
+    {
+      "english": "Wisp",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "wisp"
+        }
+      ]
+    },
+    {
+      "english": "Wonder Woman",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "wonder-woman"
+        }
+      ]
+    },
+    {
+      "english": "Xeniel",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "xeniel"
+        }
+      ]
+    },
+    {
+      "english": "Y'bneth",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "ybneth"
+        }
+      ]
+    },
+    {
+      "english": "Yan",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "yan"
+        }
+      ]
+    },
+    {
+      "english": "Yena",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "yena"
+        }
+      ]
+    },
+    {
+      "english": "Yorn",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "yorn"
+        }
+      ]
+    },
+    {
+      "english": "Yue",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "yue"
+        }
+      ]
+    },
+    {
+      "english": "Zata",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "zata"
+        }
+      ]
+    },
+    {
+      "english": "Zephys",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "zephys"
+        }
+      ]
+    },
+    {
+      "english": "Zill",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "zill"
+        }
+      ]
+    },
+    {
+      "english": "Zip",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "zip"
+        }
+      ]
+    },
+    {
+      "english": "Zuka",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "zuka"
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "english": "Amulet of Longevity",
+      "vietnamese": "Phù Chú Trường Sinh",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "amulet-of-longetivity"
+        }
+      ]
+    },
+    {
+      "english": "Ancient Scriptures",
+      "vietnamese": "Sách Cổ",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "ancient-scriptures"
+        }
+      ]
+    },
+    {
+      "english": "Apocalypse",
+      "vietnamese": "Gươm Tận Thế",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "apocalypse"
+        }
+      ]
+    },
+    {
+      "english": "Arcane Hammer",
+      "vietnamese": "Chuỳ Cổ",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "arcane-hammer"
+        }
+      ]
+    },
+    {
+      "english": "Arctic Orb",
+      "vietnamese": "Quả Cầu Băng Sương",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "arctic-orb"
+        }
+      ]
+    },
+    {
+      "english": "Astral Spear",
+      "vietnamese": "Thương Đấu Sĩ",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "astral-spear"
+        }
+      ]
+    },
+    {
+      "english": "Astrolobe",
+      "vietnamese": "Cầu Chiêm Tinh",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "astrolobe"
+        }
+      ]
+    },
+    {
+      "english": "Bastion",
+      "vietnamese": "Giáp",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "teal_bastion"
+        }
+      ]
+    },
+    {
+      "english": "Belt of Clarity",
+      "vietnamese": "Đai Kháng Phép",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "belt-of-clarity"
+        }
+      ]
+    },
+    {
+      "english": "Berith's Agony",
+      "vietnamese": "Mặt Nạ Berith",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "beriths-agony"
+        }
+      ]
+    },
+    {
+      "english": "Berserker",
+      "vietnamese": "CVL / Xuyên Giáp",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "red_berserker"
+        }
+      ]
+    },
+    {
+      "english": "Blade of Eternity",
+      "vietnamese": "Giáp Hộ Mệnh",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "blade-of-eternity"
+        }
+      ]
+    },
+    {
+      "english": "Blessed Bulwark",
+      "vietnamese": "Khiên Hoàng Kim",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "blessed-bulwark"
+        }
+      ]
+    },
+    {
+      "english": "Blitz",
+      "vietnamese": "Tốc Đánh / TLCM",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "red_blitz"
+        }
+      ]
+    },
+    {
+      "english": "Blitz Blade",
+      "vietnamese": "Gươm Sấm Sét",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "blitz-blade"
+        }
+      ]
+    },
+    {
+      "english": "Bloodied Club",
+      "vietnamese": "Chuỳ Máu",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "bloodied-club"
+        }
+      ]
+    },
+    {
+      "english": "Bloodlust",
+      "vietnamese": "Công Vật Lý / Hút Máu",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "red_bloodlust"
+        }
+      ]
+    },
+    {
+      "english": "Bloodthirst Orb",
+      "vietnamese": "Huyết Thạch",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "bloodthirst-orb"
+        }
+      ]
+    },
+    {
+      "english": "Bloodthirsty Blade",
+      "vietnamese": "Huyết Ảnh Đao",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "bloodthirsty-blade"
+        }
+      ]
+    },
+    {
+      "english": "Boomstick",
+      "vietnamese": "Trượng Bùng Nổ",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "boomstick"
+        }
+      ]
+    },
+    {
+      "english": "Bow of Slaughter",
+      "vietnamese": "Cung Tà Ma",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "bow-of-slaughter"
+        }
+      ]
+    },
+    {
+      "english": "Carano Robe",
+      "vietnamese": "Ma Pháp Trường Bào",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "carano-robe"
+        }
+      ]
+    },
+    {
+      "english": "Carano's Vow",
+      "vietnamese": "Thệ Ước Carano",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "caranos-vow"
+        }
+      ]
+    },
+    {
+      "english": "Chain Hammer",
+      "vietnamese": "Chuỳ Xích",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "chain-hammer"
+        }
+      ]
+    },
+    {
+      "english": "Chaos Bow",
+      "vietnamese": "Huyết Cung",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "chaos-bow"
+        }
+      ]
+    },
+    {
+      "english": "Claves Sancti",
+      "vietnamese": "Thánh Kiếm",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "claves-sancti"
+        }
+      ]
+    },
+    {
+      "english": "Cleaving Claymore",
+      "vietnamese": "Kiếm Dài",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "cleaving-claymore"
+        }
+      ]
+    },
+    {
+      "english": "Cleric",
+      "vietnamese": "Hút Máu Phép",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "purple_cleric"
+        }
+      ]
+    },
+    {
+      "english": "Colossus",
+      "vietnamese": "Máu Tối Đa",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "purple_colossus"
+        }
+      ]
+    },
+    {
+      "english": "Crest of Light: Blade Halo",
+      "vietnamese": "Thánh Quang Xạ Thể",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "crest-of-light-blade-halo"
+        }
+      ]
+    },
+    {
+      "english": "Crest of Light: Momentum",
+      "vietnamese": "Thánh Quang Đấu Thể",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "crest-of-light-momentum"
+        }
+      ]
+    },
+    {
+      "english": "Crest of Light: Radiant Flame",
+      "vietnamese": "Thánh Quang Hộ Thể",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "crest-of-light-radiant-flame"
+        }
+      ]
+    },
+    {
+      "english": "Crest of Light: Renewal",
+      "vietnamese": "Thánh Quang Hộ Thể",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "crest-of-light-renewal"
+        }
+      ]
+    },
+    {
+      "english": "Crest of Light: Triumph",
+      "vietnamese": "Thánh Quang Sát Thể",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "crest-of-light-triumph"
+        }
+      ]
+    },
+    {
+      "english": "Crest of Light: Unending",
+      "vietnamese": "Thánh Quang Pháp Thể",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "crest-of-light-unending"
+        }
+      ]
+    },
+    {
+      "english": "Dagger",
+      "vietnamese": "Dao Găm",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "dagger"
+        }
+      ]
+    },
+    {
+      "english": "Darksider",
+      "vietnamese": "Giáp / Hút Máu Phép",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "teal_darksider"
+        }
+      ]
+    },
+    {
+      "english": "Dawning Star",
+      "vietnamese": "Diệt Thần Cung",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "dawning-star"
+        }
+      ]
+    },
+    {
+      "english": "Daze",
+      "vietnamese": "Ngất Ngư",
+      "entities": [
+        {
+          "category": "talents",
+          "id": "daze"
+        }
+      ]
+    },
+    {
+      "english": "Death Curse",
+      "vietnamese": "Đao Truy Hồn",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "death-curse"
+        }
+      ]
+    },
+    {
+      "english": "Death Sickle",
+      "vietnamese": "Liềm Đoạt Mệnh",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "death-sickle"
+        }
+      ]
+    },
+    {
+      "english": "Degenerate",
+      "vietnamese": "Tốc Đánh / XG Phép",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "teal_degenerate"
+        }
+      ]
+    },
+    {
+      "english": "Devil's Handshake",
+      "vietnamese": "Vuốt Hung Tàn",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "devils-handshake"
+        }
+      ]
+    },
+    {
+      "english": "Diao Chan",
+      "vietnamese": "Điêu Thuyền",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "diaochan"
+        }
+      ]
+    },
+    {
+      "english": "Dragoon",
+      "vietnamese": "Công Vật Lý / Xuyên Giáp",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "teal_dragoon"
+        }
+      ]
+    },
+    {
+      "english": "Earth Gem",
+      "vietnamese": "Thổ Hệ Bảo Thạch",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "earth-gem"
+        }
+      ]
+    },
+    {
+      "english": "Eclipsing Bow",
+      "vietnamese": "Xạ Nhật Cung",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "eclipsing-bow"
+        }
+      ]
+    },
+    {
+      "english": "Elemental Gem",
+      "vietnamese": "Nguyên Tố Bảo Thạch",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "elemental-gem"
+        }
+      ]
+    },
+    {
+      "english": "Enchanted Kicks",
+      "vietnamese": "Giày Phù Thuỷ",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "enchanted-kicks"
+        }
+      ]
+    },
+    {
+      "english": "Enchanted Scroll",
+      "vietnamese": "Sớ Ma Thuật",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "enchanted-scroll"
+        }
+      ]
+    },
+    {
+      "english": "Enfeeble",
+      "vietnamese": "Suy Nhược",
+      "entities": [
+        {
+          "category": "talents",
+          "id": "enfeeble"
+        }
+      ]
+    },
+    {
+      "english": "Evil Secrets",
+      "vietnamese": "Xuyên Tâm Lệnh",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "evil-secrets"
+        }
+      ]
+    },
+    {
+      "english": "Execute",
+      "vietnamese": "Bộc Phá",
+      "entities": [
+        {
+          "category": "talents",
+          "id": "execute"
+        }
+      ]
+    },
+    {
+      "english": "Fafnir's Talon",
+      "vietnamese": "Kiếm Fafnir",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "fafnirs-talon"
+        }
+      ]
+    },
+    {
+      "english": "Fairy",
+      "vietnamese": "Tốc Đánh / Tốc Chạy",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "purple_fairy"
+        }
+      ]
+    },
+    {
+      "english": "Fenrir's Tooth",
+      "vietnamese": "Nanh Fenrir",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "fenrirs-tooth"
+        }
+      ]
+    },
+    {
+      "english": "Fire Gem",
+      "vietnamese": "Hoả Hệ Bảo Thạch",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "fire-gem"
+        }
+      ]
+    },
+    {
+      "english": "Flashy Boots",
+      "vietnamese": "Giày Thuật Sĩ",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "flashy-boots"
+        }
+      ]
+    },
+    {
+      "english": "Flicker",
+      "vietnamese": "Tốc Biến",
+      "entities": [
+        {
+          "category": "talents",
+          "id": "flicker"
+        }
+      ]
+    },
+    {
+      "english": "Flowborn (Mage)",
+      "vietnamese": "Flowborn (Pháp Sư)",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "flowborn_mage"
+        }
+      ]
+    },
+    {
+      "english": "Flowborn (Marksman)",
+      "vietnamese": "Flowborn (Xạ Thủ)",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "flowborn_marksman"
+        }
+      ]
+    },
+    {
+      "english": "Frost Cape",
+      "vietnamese": "Áo Choàng Băng Giá",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "frost-cape"
+        }
+      ]
+    },
+    {
+      "english": "Frost Guard",
+      "vietnamese": "Băng Nhẫn Skadi",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "frost-guard"
+        }
+      ]
+    },
+    {
+      "english": "Frost Hammer",
+      "vietnamese": "Chuỳ Băng",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "frost-hammer"
+        }
+      ]
+    },
+    {
+      "english": "Frosty's Revenge",
+      "vietnamese": "Trượng băng",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "frostys-revenge"
+        }
+      ]
+    },
+    {
+      "english": "Gaia's Standard",
+      "vietnamese": "Giáp Gaia",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "gaias-standard"
+        }
+      ]
+    },
+    {
+      "english": "Gauntlets of Grace",
+      "vietnamese": "Găng Chúc Phúc",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "gauntlets-of-grace"
+        }
+      ]
+    },
+    {
+      "english": "Gilded Greaves",
+      "vietnamese": "Giày Kiên Cường",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "gilded-greaves"
+        }
+      ]
+    },
+    {
+      "english": "Gladiator's Gauntlets",
+      "vietnamese": "Găng Giác Đấu",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "gladiators-gauntlets"
+        }
+      ]
+    },
+    {
+      "english": "Gloves",
+      "vietnamese": "Găng Tay",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "gloves"
+        }
+      ]
+    },
+    {
+      "english": "Gnoll Cleaver",
+      "vietnamese": "Rìu Gnoll",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "gnoll-cleaver"
+        }
+      ]
+    },
+    {
+      "english": "Greaves of Protection",
+      "vietnamese": "Giáp Chân",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "greaves-of-protection"
+        }
+      ]
+    },
+    {
+      "english": "Guardian",
+      "vietnamese": "Tốc Đánh / Máu / Giáp",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "red_guardian"
+        }
+      ]
+    },
+    {
+      "english": "Heal",
+      "vietnamese": "Cấp Cứu",
+      "entities": [
+        {
+          "category": "talents",
+          "id": "heal"
+        }
+      ]
+    },
+    {
+      "english": "Heart of Incubus",
+      "vietnamese": "Tim Incubus",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "heart-of-incubus"
+        }
+      ]
+    },
+    {
+      "english": "Hecate's Diadem",
+      "vietnamese": "Vương Miện Hecate",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "hecates-diadem"
+        }
+      ]
+    },
+    {
+      "english": "Hecule's Madness",
+      "vietnamese": "Hercule Thịnh Nộ",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "hecules-madness"
+        }
+      ]
+    },
+    {
+      "english": "Hermes Select",
+      "vietnamese": "Giày Hermes",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "hermes-select"
+        }
+      ]
+    },
+    {
+      "english": "Hexer",
+      "vietnamese": "Công Phép / GHC",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "teal_hexer"
+        }
+      ]
+    },
+    {
+      "english": "Holy of Holies",
+      "vietnamese": "Sách Thánh",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "holy-of-holies"
+        }
+      ]
+    },
+    {
+      "english": "Ironthorn Buckler",
+      "vietnamese": "Khiên Tròn",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "ironthorn-buckler"
+        }
+      ]
+    },
+    {
+      "english": "Knight's Plate",
+      "vietnamese": "Giáp Hiệp Sĩ",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "knights-plate"
+        }
+      ]
+    },
+    {
+      "english": "Kukri",
+      "vietnamese": "Rựa Thợ Săn",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "kukri"
+        }
+      ]
+    },
+    {
+      "english": "Lapis Ring",
+      "vietnamese": "Nhẫn Lapis",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "lapis-ring"
+        }
+      ]
+    },
+    {
+      "english": "Leviathan",
+      "vietnamese": "Rìu Leviathan",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "leviathan"
+        }
+      ]
+    },
+    {
+      "english": "Light Armor",
+      "vietnamese": "Giáp Nhẹ",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "light-armor"
+        }
+      ]
+    },
+    {
+      "english": "Loki's Curse",
+      "vietnamese": "Gươm Loki",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "lokis-curse"
+        }
+      ]
+    },
+    {
+      "english": "Longinus Spear",
+      "vietnamese": "Thương Longinus",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "longinus-spear"
+        }
+      ]
+    },
+    {
+      "english": "Magic Ring",
+      "vietnamese": "Nhẫn Ma Pháp",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "magic-ring"
+        }
+      ]
+    },
+    {
+      "english": "Mail of Pain",
+      "vietnamese": "Giáp Thống Khổ",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "mail-of-pain"
+        }
+      ]
+    },
+    {
+      "english": "Mantle of Ra",
+      "vietnamese": "Áo Choàng Thần Ra",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "mantle-of-ra"
+        }
+      ]
+    },
+    {
+      "english": "Medallion of Troy",
+      "vietnamese": "Huân Chương Troy",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "medallion-of-troy"
+        }
+      ]
+    },
+    {
+      "english": "Monarch",
+      "vietnamese": "Giáp Phép",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "teal_monarch"
+        }
+      ]
+    },
+    {
+      "english": "Monster's Bane",
+      "vietnamese": "Gươm Hiến Tế",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "monsters-bane"
+        }
+      ]
+    },
+    {
+      "english": "Mother Earth: Barrier",
+      "vietnamese": "Đại Địa Thần Khiên",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "mother-earth-barrier"
+        }
+      ]
+    },
+    {
+      "english": "Mother Earth: Cleansing",
+      "vietnamese": "Đại Địa Mở Trói",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "mother-earth-cleansing"
+        }
+      ]
+    },
+    {
+      "english": "Mother Earth: Magic Eye",
+      "vietnamese": "Đại Địa Ma Nhãn",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "mother-earth-magic-eye"
+        }
+      ]
+    },
+    {
+      "english": "Mother Earth: Spout",
+      "vietnamese": "Đại Địa Hồi Huyết",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "mother-earth-spout"
+        }
+      ]
+    },
+    {
+      "english": "Mother Earth: Surge",
+      "vietnamese": "Đại Địa Thần Tốc",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "mother-earth-surge"
+        }
+      ]
+    },
+    {
+      "english": "Mr. Stabby",
+      "vietnamese": "Đao Truy Kích",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "mr-stabby"
+        }
+      ]
+    },
+    {
+      "english": "Muramasa",
+      "vietnamese": "Kiếm Muramasa",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "muramasa"
+        }
+      ]
+    },
+    {
+      "english": "Mythril",
+      "vietnamese": "Giáp / Giáp Phép",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "teal_mythril"
+        }
+      ]
+    },
+    {
+      "english": "Necklace of Vitality",
+      "vietnamese": "Dây Chuyền Hồng Ngọc",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "necklace-of-vitality"
+        }
+      ]
+    },
+    {
+      "english": "Nomad",
+      "vietnamese": "Công Phép / XG Phép",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "red_nomad"
+        }
+      ]
+    },
+    {
+      "english": "Odin's Will",
+      "vietnamese": "Giáp Cuồng Nộ",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "odins-will"
+        }
+      ]
+    },
+    {
+      "english": "Omni Arms",
+      "vietnamese": "Phức Hợp Kiếm",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "omni-arms"
+        }
+      ]
+    },
+    {
+      "english": "Orb of the Magi",
+      "vietnamese": "Ngọc Đại Pháp Sư",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "orb-of-the-magi"
+        }
+      ]
+    },
+    {
+      "english": "Paladin",
+      "vietnamese": "Máu / Giảm Hồi Chiêu",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "teal_paladin"
+        }
+      ]
+    },
+    {
+      "english": "Phoenix Tear",
+      "vietnamese": "Phượng Hoàng Lệ",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "phoenix-tear"
+        }
+      ]
+    },
+    {
+      "english": "Platinum Gauntlets",
+      "vietnamese": "Găng Bạch Kim",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "platinum-gauntlets"
+        }
+      ]
+    },
+    {
+      "english": "Punish",
+      "vietnamese": "Trừng Trị",
+      "entities": [
+        {
+          "category": "talents",
+          "id": "punish"
+        }
+      ]
+    },
+    {
+      "english": "Purify",
+      "vietnamese": "Thanh Tẩy",
+      "entities": [
+        {
+          "category": "talents",
+          "id": "purify"
+        }
+      ]
+    },
+    {
+      "english": "Radiant Round Shield",
+      "vietnamese": "Khiên Thánh Quang",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "radiant-round-shield"
+        }
+      ]
+    },
+    {
+      "english": "Raid Hand Crossbow",
+      "vietnamese": "Vô Ảnh Tiễn",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "raid-hand-crossbow"
+        }
+      ]
+    },
+    {
+      "english": "Rampage",
+      "vietnamese": "TLCM / STCM",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "red_rampage"
+        }
+      ]
+    },
+    {
+      "english": "Rankbreaker",
+      "vietnamese": "Thương Xuyên Phá",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "rankbreaker"
+        }
+      ]
+    },
+    {
+      "english": "Reaper",
+      "vietnamese": "Hút Máu",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "purple_reaper"
+        }
+      ]
+    },
+    {
+      "english": "Reliever",
+      "vietnamese": "Máu / Hồi / Tốc Chạy",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "purple_reliever"
+        }
+      ]
+    },
+    {
+      "english": "Rhea's Blessing",
+      "vietnamese": "Trượng Rhea",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "rheas-blessing"
+        }
+      ]
+    },
+    {
+      "english": "Ring of Vitality",
+      "vietnamese": "Nhẫn Hồng Ngọc",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "ring-of-vitality"
+        }
+      ]
+    },
+    {
+      "english": "Roar",
+      "vietnamese": "Gầm Thét",
+      "entities": [
+        {
+          "category": "talents",
+          "id": "roar"
+        }
+      ]
+    },
+    {
+      "english": "Rock Shield",
+      "vietnamese": "Nham Thuẫn",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "rock-shield"
+        }
+      ]
+    },
+    {
+      "english": "Samurai",
+      "vietnamese": "Công Vật Lý",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "red_samurai"
+        }
+      ]
+    },
+    {
+      "english": "Savage",
+      "vietnamese": "Tỉ Lệ Chí Mạng",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "red_savage"
+        }
+      ]
+    },
+    {
+      "english": "Scorching Wind",
+      "vietnamese": "Cung Bão Tố",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "scorching-wind"
+        }
+      ]
+    },
+    {
+      "english": "Shield of the Lost",
+      "vietnamese": "Khiên Thất Truyền",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "shield-of-the-lost"
+        }
+      ]
+    },
+    {
+      "english": "Short Sword",
+      "vietnamese": "Kiếm Ngắn",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "short-sword"
+        }
+      ]
+    },
+    {
+      "english": "Shuriken",
+      "vietnamese": "Phi Tiêu",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "shuriken"
+        }
+      ]
+    },
+    {
+      "english": "Slikk's Sting",
+      "vietnamese": "Song Đao Bão Táp",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "slikks-sting"
+        }
+      ]
+    },
+    {
+      "english": "Soaring Aura",
+      "vietnamese": "Gươm Hiền Triết",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "soaring-aura"
+        }
+      ]
+    },
+    {
+      "english": "Sonic Boots",
+      "vietnamese": "Giày Hộ Vệ",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "sonic-boots"
+        }
+      ]
+    },
+    {
+      "english": "Soulforged Crown",
+      "vietnamese": "Vương Miện Linh Hồn",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "soulforged-crown"
+        }
+      ]
+    },
+    {
+      "english": "Soulreaver",
+      "vietnamese": "Kiếm Truy Hồn",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "soulreaver"
+        }
+      ]
+    },
+    {
+      "english": "Sovereign",
+      "vietnamese": "Công Phép / Tốc Đánh",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "red_sovereign"
+        }
+      ]
+    },
+    {
+      "english": "Speed Boots",
+      "vietnamese": "Giày Thép",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "speed-boots"
+        }
+      ]
+    },
+    {
+      "english": "Spell Tome",
+      "vietnamese": "Sách Phép",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "spell-tome"
+        }
+      ]
+    },
+    {
+      "english": "Spooky Mask",
+      "vietnamese": "Mặt Nạ Ma Quái",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "spooky-mask"
+        }
+      ]
+    },
+    {
+      "english": "Sprint",
+      "vietnamese": "Tốc Hành",
+      "entities": [
+        {
+          "category": "talents",
+          "id": "sprint"
+        }
+      ]
+    },
+    {
+      "english": "Staff of Nuul",
+      "vietnamese": "Trượng Hỗn Mang",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "staff-of-nuul"
+        }
+      ]
+    },
+    {
+      "english": "Teleport",
+      "vietnamese": "Dịch Chuyển",
+      "entities": [
+        {
+          "category": "talents",
+          "id": "teleport"
+        }
+      ]
+    },
+    {
+      "english": "Tempest Blades",
+      "vietnamese": "Song Đao",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "tempest-blades"
+        }
+      ]
+    },
+    {
+      "english": "Templar",
+      "vietnamese": "Giảm Hồi Chiêu",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "teal_templar"
+        }
+      ]
+    },
+    {
+      "english": "The Aegis",
+      "vietnamese": "Khiên Huyền Thoại",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "the-aegis"
+        }
+      ]
+    },
+    {
+      "english": "The Beast",
+      "vietnamese": "Quỷ Kiếm",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "the-beast"
+        }
+      ]
+    },
+    {
+      "english": "The Diminisher",
+      "vietnamese": "Thương Khung Kiếm",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "the-diminisher"
+        }
+      ]
+    },
+    {
+      "english": "Thundercaller Halberd",
+      "vietnamese": "Đinh Ba Sấm Sét",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "thundercaller-halberd"
+        }
+      ]
+    },
+    {
+      "english": "Tome of the Reaper",
+      "vietnamese": "Sách Truy Hồn",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "tome-of-the-reaper"
+        }
+      ]
+    },
+    {
+      "english": "Tyrant",
+      "vietnamese": "Máu Tối Đa / TLCM",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "purple_tyrant"
+        }
+      ]
+    },
+    {
+      "english": "Undying",
+      "vietnamese": "Máu / Hồi Máu",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "purple_undying"
+        }
+      ]
+    },
+    {
+      "english": "Uriel's Brand",
+      "vietnamese": "Gươm Uriel",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "uriels-brand"
+        }
+      ]
+    },
+    {
+      "english": "Vampire",
+      "vietnamese": "Công Phép / HM Phép",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "purple_vampire"
+        }
+      ]
+    },
+    {
+      "english": "Virtue's Bracelet",
+      "vietnamese": "Vòng Đức Hạnh",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "virtues-bracelet"
+        }
+      ]
+    },
+    {
+      "english": "Virtue's Necklace",
+      "vietnamese": "Dây Chuyền Lục Bảo",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "virtues-necklace"
+        }
+      ]
+    },
+    {
+      "english": "Vlad's Impaler",
+      "vietnamese": "Huyết Trượng",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "vlads-impaler"
+        }
+      ]
+    },
+    {
+      "english": "War Boots",
+      "vietnamese": "Giày Du Mục",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "war-boots"
+        }
+      ]
+    },
+    {
+      "english": "Whispering Wind",
+      "vietnamese": "Cung Gió Lốc",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "whispering-wind"
+        }
+      ]
+    },
+    {
+      "english": "Wildfire: Barrier",
+      "vietnamese": "Liệt Hoả Thần Khiên",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "wildfire-barrier"
+        }
+      ]
+    },
+    {
+      "english": "Wildfire: Cleansing",
+      "vietnamese": "Liệt Hoả Mở Trói",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "wildfire-cleansing"
+        }
+      ]
+    },
+    {
+      "english": "Wildfire: Magic Eye",
+      "vietnamese": "Liệt Hoả Ma Nhãn",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "wildfire-magic-eye"
+        }
+      ]
+    },
+    {
+      "english": "Wildfire: Spout",
+      "vietnamese": "Liệt Hoả Hồi Huyết",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "wildfire-spout"
+        }
+      ]
+    },
+    {
+      "english": "Wildfire: Surge",
+      "vietnamese": "Liệt Hoả Thần Tốc",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "wildfire-surge"
+        }
+      ]
+    },
+    {
+      "english": "Windrider Feather",
+      "vietnamese": "Lông Vũ",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "windrider-feather"
+        }
+      ]
+    },
+    {
+      "english": "Wings of Providence",
+      "vietnamese": "Đôi Cánh Thần Linh",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "wings-of-providence"
+        }
+      ]
+    },
+    {
+      "english": "Wise",
+      "vietnamese": "Công Phép",
+      "entities": [
+        {
+          "category": "arcanas",
+          "id": "red_wise"
+        }
+      ]
+    },
+    {
+      "english": "Wukong",
+      "vietnamese": "Ngộ Không",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "wukong"
+        }
+      ]
+    },
+    {
+      "english": "Zanis",
+      "vietnamese": "Triệu Vân",
+      "entities": [
+        {
+          "category": "heroes",
+          "id": "zanis"
+        }
+      ]
+    },
+    {
+      "english": "Zweihander",
+      "vietnamese": "Thập Tự Kiếm",
+      "entities": [
+        {
+          "category": "equipments",
+          "id": "zweihander"
+        }
+      ]
+    }
+  ]
+}

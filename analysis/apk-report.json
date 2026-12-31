@@ -1,0 +1,92 @@
+{
+  "input": "AOV_Private_VPS_Standalone_1.19.1.1.apk",
+  "bytes": 545212000,
+  "sha256": "055dc172ff9995ac3feee3410fbbf76b469e831fc6ae265f1ed5bd515d8b4fd0",
+  "entries": 11986,
+  "uncompressed_bytes": 849052953,
+  "abis": [
+    "armeabi-v7a"
+  ],
+  "managed_assemblies": [
+    "assets/bin/Data/Managed/Assembly-CSharp-firstpass.dll",
+    "assets/bin/Data/Managed/Assembly-CSharp.dll",
+    "assets/bin/Data/Managed/Assembly-UnityScript-firstpass.dll",
+    "assets/bin/Data/Managed/Pathfinding.ClipperLib.dll",
+    "assets/bin/Data/Managed/Pathfinding.Poly2Tri.dll",
+    "assets/bin/Data/Managed/System.Core.dll",
+    "assets/bin/Data/Managed/System.dll",
+    "assets/bin/Data/Managed/UnityEngine.UI.dll",
+    "assets/bin/Data/Managed/UnityEngine.dll",
+    "assets/bin/Data/Managed/mscorlib.dll"
+  ],
+  "comparison": {
+    "file": "AOV_Offline_Local_1.19.1.1.apk",
+    "different_entries": [
+      {
+        "path": "AndroidManifest.xml",
+        "private_bytes": 44436,
+        "offline_bytes": 44584,
+        "private_crc32": "21ea4fa2",
+        "offline_crc32": "f7ceb597"
+      },
+      {
+        "path": "META-INF/CERT.RSA",
+        "private_bytes": 1237,
+        "offline_bytes": 1237,
+        "private_crc32": "10206dcc",
+        "offline_crc32": "992b4c30"
+      },
+      {
+        "path": "META-INF/CERT.SF",
+        "private_bytes": 1448103,
+        "offline_bytes": 1448103,
+        "private_crc32": "281fd1a6",
+        "offline_crc32": "36d92994"
+      },
+      {
+        "path": "META-INF/MANIFEST.MF",
+        "private_bytes": 1448031,
+        "offline_bytes": 1448031,
+        "private_crc32": "3e724632",
+        "offline_crc32": "c710130c"
+      },
+      {
+        "path": "assets/bin/Data/Managed/Assembly-CSharp-firstpass.dll",
+        "private_bytes": 4058624,
+        "offline_bytes": 4058624,
+        "private_crc32": "3e534010",
+        "offline_crc32": "1666d7f0"
+      },
+      {
+        "path": "assets/bin/Data/Managed/Assembly-CSharp.dll",
+        "private_bytes": 7673856,
+        "offline_bytes": 7673344,
+        "private_crc32": "95f49bfa",
+        "offline_crc32": "e1f6b1ff"
+      },
+      {
+        "path": "assets/bin/Data/Managed/Assembly-UnityScript-firstpass.dll",
+        "private_bytes": 4096,
+        "offline_bytes": 4096,
+        "private_crc32": "1d08aad4",
+        "offline_crc32": "e996d407"
+      }
+    ],
+    "private_only": [],
+    "offline_only": []
+  },
+  "package": "com.garena.game.kgsam",
+  "version": "1.19.1.1",
+  "min_sdk": 15,
+  "target_sdk": 28,
+  "transport": {
+    "family": "IPv4",
+    "protocol": "TCP",
+    "default_endpoint": "180.93.193.192:6629",
+    "override_file": "/sdcard/Download/aov_vps.txt",
+    "header": "int32_le payload_length + uint8 message_type",
+    "maximum_payload": 1048576,
+    "default_tick_ms": 66,
+    "max_commands_per_tick": 30
+  }
+}

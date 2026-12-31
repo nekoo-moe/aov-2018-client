@@ -53,3 +53,33 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# AOV host and Android build outputs
+*.apk
+*.apk.idsig
+*.dll
+*.so
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.log
+.env
+.env.*
+!.env.example
+**/node_modules/
+**/dist/
+**/bin/
+**/obj/
+**/__pycache__/
+host/data/
+host/dashboard-dist/
+host/aov_vps.txt
+android-compat/decoded/
+android-compat/sources-only/
+android-compat/managed/
+android-compat/keys/
+android-compat/base-manifest.xml
+analysis/*
+!analysis/protocol-parity.md
+!analysis/apk-report.json
