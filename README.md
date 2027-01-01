@@ -1,5 +1,17 @@
-# aov-2018-client
+# aov-2018-client — Arena of Valor 2018 / Liên Quân Mobile
 AoV 2018 Clients with Client and Server, you may need compile it by yourself
+
+## English overview
+
+Arena of Valor (AoV), also known as Liên Quân Mobile in Vietnam and RoV in Thailand, version **1.19.1.1**. This project provides a self-hosted Node.js/TypeScript game server for PC and VPS, Android client compatibility patches, LAN multiplayer support, Vietnamese localization, and a React dashboard built with shadcn/ui.
+
+The PC host manages SQLite accounts, authentication, rooms, bots, matchmaking, friends, chat, match history, and lockstep frame relay. The Android Unity client runs battle simulation, AI, and rendering. The supplied native libraries use ARM32, and Vietnamese localization currently covers part of the game's text.
+
+Vietnamese instructions below cover Windows setup, Linux VPS hosting, Android APK builds, equipment and arcana presets, and the current implementation status.
+
+[Chạy host](#chạy-nhanh-host) · [Kết nối điện thoại](#kết-nối-điện-thoại) · [Chạy trên VPS](#chạy-trên-vps) · [Build APK](#build-apk-từ-source) · [Chức năng và giới hạn](#chức-năng-và-giới-hạn-hiện-tại)
+
+## Tổng quan
 
 Host TCP bằng Node.js và TypeScript cho client AOV 1.19.1.1, kèm mã vá APK để nhập địa chỉ PC, đăng nhập, quản lý phòng và hiển thị tiếng Việt.
 
