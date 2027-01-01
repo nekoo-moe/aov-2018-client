@@ -10,6 +10,7 @@ import { test, type TestContext } from "node:test";
 import { AovHost } from "./server.js";
 import { Message } from "./protocol.js";
 import { ALL_HEROES, ALL_SKINS } from "./catalog.js";
+import { AccountStore } from "./store.js";
 
 interface Packet { type: number; payload: Buffer }
 interface Waiting {
@@ -131,7 +132,7 @@ async function fixture(
 
 function assertDefaultAccount(profile: ObjectData): void {
   for (const [field, expected] of Object.entries({
-    level: 1, pvp_level: 1, exp: 0, pvp_exp: 0, gold: 0, diamond: 0, dian_quan: 0,
+    level: 1, pvp_level: 1, talent_unlock_level: 19, exp: 0, pvp_exp: 0, gold: 0, diamond: 0, dian_quan: 0,
     owned_heroes: [...ALL_HEROES], owned_skins: [...ALL_SKINS], head_img: 0, head_icon_id: 1, avatar_url: "",
     rank_grade: 1, rank_star: 0, rank_max_grade: 1, wins: 0, stats_b64: "", symbol_data: "",
   })) {
@@ -147,7 +148,7 @@ test("message IDs agree with captured APK constants", async () => {
   assert.deepEqual(new Set(serverIds), new Set(ids));
 });
 
-test("new registered and guest accounts start with full hero and skin ownership", async context => {
+test("new registered and guest accounts start with full heroes, skins and talents", async context => {
   const { connect } = await fixture(context);
   const registered = await connect();
   const profile = await registered.register("new_account");
@@ -164,6 +165,46 @@ test("new registered and guest accounts start with full hero and skin ownership"
   assert.equal(welcome.username, "");
   registered.send(Message.HistoryRequest);
   assert.deepEqual((await registered.json(Message.HistoryResponse)).records, []);
+});
+
+test("existing accounts gain all talents while preserving saved progression across restart", async context => {
+  const password = "talent-upgrade-password";
+  const salt = Buffer.alloc(16, 7);
+  const hash = scryptSync(password, salt, 64, { N: 16384, r: 8, p: 1 });
+  const { host, connect, database } = await fixture(context, {}, path => {
+    const store = new AccountStore(path);
+    store.register("talent_upgrade", "Existing player", salt, hash);
+    store.close();
+    const previous = new DatabaseSync(path);
+    try {
+      const columns = previous.prepare("PRAGMA table_info(accounts)").all();
+      if (columns.some(column => column.name === "talent_unlock_level")) {
+        previous.exec("ALTER TABLE accounts DROP COLUMN talent_unlock_level");
+      }
+      previous.exec("UPDATE accounts SET level=4,pvp_level=3,gold=250,diamond=3,dian_quan=5,wins=2");
+    } finally {
+      previous.close();
+    }
+  });
+  const client = await connect();
+  client.send(Message.AuthLogin, { username: "talent_upgrade", password });
+  const profile = await client.json(Message.AuthOk);
+  for (const [field, expected] of Object.entries({
+    talent_unlock_level: 19, level: 4, pvp_level: 3, gold: 250, diamond: 3, dian_quan: 5, wins: 2,
+    owned_heroes: [...ALL_HEROES], owned_skins: [...ALL_SKINS],
+  })) {
+    assert.deepEqual(profile[field], expected, field);
+  }
+  await host.stop();
+  const persisted = new DatabaseSync(database);
+  persisted.prepare("UPDATE accounts SET talent_unlock_level=0").run();
+  persisted.close();
+  const restarted = new AccountStore(database);
+  try {
+    assert.equal(restarted.byUsername("talent_upgrade")!.profile.talent_unlock_level, 0);
+  } finally {
+    restarted.close();
+  }
 });
 
 test("legacy account migration resets progression once and preserves login, identity and friends", async context => {

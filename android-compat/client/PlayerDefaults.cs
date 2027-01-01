@@ -11,6 +11,7 @@ namespace Aov.PcClient
     {
         private static uint level = 1;
         private static uint pvpLevel = 1;
+        private static uint talentUnlockLevel;
         private static uint exp;
         private static uint pvpExp;
         private static uint gold;
@@ -33,6 +34,7 @@ namespace Aov.PcClient
             {
                 level = 1;
                 pvpLevel = 1;
+                talentUnlockLevel = 0;
                 exp = 0;
                 pvpExp = 0;
                 gold = 0;
@@ -43,6 +45,7 @@ namespace Aov.PcClient
             }
             level = Math.Max(1, ReadUInt(data, "level", level));
             pvpLevel = Math.Max(1, ReadUInt(data, "pvp_level", authentication ? level : pvpLevel));
+            talentUnlockLevel = ReadUInt(data, "talent_unlock_level", talentUnlockLevel);
             exp = ReadUInt(data, "exp", exp);
             pvpExp = ReadUInt(data, "pvp_exp", pvpExp);
             gold = ReadUInt(data, "gold", gold);
@@ -58,6 +61,11 @@ namespace Aov.PcClient
             }
             ApplyProgressionAndCurrencies();
             if (data.ContainsKey("owned_heroes") || data.ContainsKey("owned_skins")) InitializeOwnedHeroes();
+        }
+
+        public static uint GetTalentUnlockLevel(CRoleInfo role)
+        {
+            return role == null ? 0 : Math.Max(role.PvpLevel, talentUnlockLevel);
         }
 
         public static CSPkg PrepareLogin(CSPkg packet)

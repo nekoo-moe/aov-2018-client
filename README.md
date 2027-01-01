@@ -95,6 +95,8 @@ Nhấn Ctrl+C trong terminal để dừng host. Khi sao lưu, dừng tiến trì
 
 Tài khoản đăng ký và tài khoản khách bắt đầu ở cấp 1, vàng/ruby/quân huy bằng 0, rank ban đầu và trang ngọc trống. Mặc định PC cấp quyền sở hữu toàn bộ 66 tướng được bộ tài nguyên hỗ trợ và 402 ID cấu hình trang phục native, bao gồm ngoại hình gốc. Client kiểm tra tài nguyên mô hình trước khi hiển thị trang phục. Lần kiểm tra catalog trên thiết bị ghi nhận 198 mục đủ tài nguyên. Số ID được cấp quyền và số trang phục có thể hiển thị phụ thuộc phạm vi tài nguyên trong APK.
 
+Tất cả 10 phép phù trợ native được mở sẵn bằng trường talent_unlock_level mặc định 19 trong hồ sơ SQLite trên PC. Khi nâng cấp database cũ, host tự thêm cột này cho tài khoản hiện có. Client dùng giá trị này cho điều kiện mở phù trợ trong danh sách sảnh, mô tả và chọn phép trước trận. Cấp tài khoản và cấp PvP vẫn lấy từ các trường level và pvp_level. Bản vá client GetTalentUnlockLevel cần được build và cài cập nhật để đọc trường mới. Danh sách phép hợp lệ cho từng bản đồ tiếp tục lấy từ cấu hình native.
+
 Client giữ cờ bỏ qua tutorial của lớp tương thích để vào sảnh PC trực tiếp. Các giới hạn tính năng theo cấp vẫn dùng cấp tài khoản.
 
 Lần mở cơ sở dữ liệu cũ đầu tiên áp dụng migration player_defaults_v1 để đặt tiền, tiến độ, rank, lịch sử và các trang ngọc mẫu về ban đầu. Username, mật khẩu, token, UID, tên hiển thị và danh sách bạn bè được giữ. Migration lịch sử starter_heroes_v1 cấp sáu tướng khởi đầu. Migration full_ownership_v1 tiếp tục gộp toàn bộ tướng và ID trang phục ở trên vào quyền sở hữu của tài khoản hiện có, chỉ cập nhật hai cột owned_heroes và owned_skins. Mỗi migration chỉ chạy một lần, các lần khởi động tiếp theo đọc tiến độ đã lưu. Quyền sở hữu được quản lý trong SQLite trên PC và gửi khi đăng nhập. Đăng nhập lại để client nhận thay đổi.
@@ -231,7 +233,7 @@ Chi tiết mã lệnh và đối chiếu nằm trong [bảng parity](analysis/pr
 | Chọn tướng, tải trận, relay frame | Có kiểm thử với hai client giao thức |
 | Kết quả trận | Host nhận báo cáo từ client |
 | Dashboard PC | Có giao diện và kiểm thử HTTP |
-| Tài nguyên tài khoản | Cấp 1, tiền bằng 0, full 66 tướng và quyền sở hữu trang phục theo catalog, cache native theo hồ sơ PC |
+| Tài nguyên tài khoản | Cấp 1, tiền bằng 0, full 66 tướng, trang phục theo catalog và 10 phép phù trợ, cache native theo hồ sơ PC |
 | Trang bị gợi ý | Dùng cấu hình server hợp lệ, lấy bộ native khi server thiếu đề cử |
 | Ngọc gợi ý | Có bảng native cấp I–III và giao diện xem trước, kho theo tài khoản |
 | Phù hiệu đời mới | Client này cần thêm tài nguyên, UI và xử lý tương ứng |
@@ -258,7 +260,7 @@ npm ci
 npm run verify
 ~~~
 
-Lần chạy gần nhất có **14/14 bài qua**. Bộ kiểm thử dùng socket TCP và HTTP thật, cơ sở dữ liệu tạm và hai client mô phỏng để kiểm tra framing, auth, đăng ký đồng thời, full quyền sở hữu tướng/trang phục mặc định, migration dữ liệu cũ, phòng/bot, độ khó AI, ghép đội, frame, kết thúc trận, dashboard và lưu dữ liệu qua restart. Payload command chiến đấu trong các bài là fixture kiểm thử giao thức.
+Lần chạy gần nhất có **15/15 bài qua**. Bộ kiểm thử dùng socket TCP và HTTP thật, cơ sở dữ liệu tạm và hai client mô phỏng để kiểm tra framing, auth, đăng ký đồng thời, full quyền sở hữu tướng/trang phục và phù trợ mặc định, nâng cấp tài khoản cũ với tiến độ đã lưu, migration dữ liệu cũ, phòng/bot, độ khó AI, ghép đội, frame, kết thúc trận, dashboard và lưu dữ liệu qua restart. Payload command chiến đấu trong các bài là fixture kiểm thử giao thức.
 
 Trên Galaxy A12 đã xác nhận cài đặt, giải nén, đăng ký/đăng nhập qua LAN, vào sảnh và hiển thị chữ Việt. Luồng đấu bot qua phòng PC đã vào trận. Log xác nhận cả chín bot và người chơi mua trang bị, với vàng giảm và inventory tăng tương ứng. Nút Chơi cùng bạn ẩn trong trận, mua nhanh nhận thao tác bình thường. Ảnh và log kiểm tra được lưu cục bộ ở analysis/device. Trận nhiều điện thoại thật, desync và hồi phục trận còn chờ xác nhận.
 

@@ -109,6 +109,25 @@ DelegateBody("SyncCustomAvatars", "SyncCustomAvatars", OpCodes.Ldarg_0);
 DelegateBody("HandleSymbolBuy", "DenyLocalPurchase", OpCodes.Ldarg_0);
 DelegateBody("HandleShopBuy", "DenyLocalPurchase", OpCodes.Ldarg_0);
 
+int talentLevelChecks = 0;
+foreach (TypeDef type in client.GetTypes().Where(type => type.FullName == "CAddSkillSys" || type.FullName == "CAddSkillView"))
+{
+    foreach (MethodDef method in type.Methods.Where(method => method.HasBody))
+    {
+        for (int index = 0; index + 2 < method.Body.Instructions.Count; index++)
+        {
+            Instruction instruction = method.Body.Instructions[index];
+            if (instruction.Operand is not IMethod called || called.Name != "get_PvpLevel") continue;
+            if (method.Body.Instructions[index + 2].Operand is not IField field ||
+                field.DeclaringType.FullName != "ResData.ResSkillUnlock" || field.Name != "wAcntLevel") continue;
+            instruction.OpCode = OpCodes.Call;
+            instruction.Operand = Import(client, playerDefaults, "GetTalentUnlockLevel");
+            talentLevelChecks++;
+        }
+    }
+}
+if (talentLevelChecks != 4) throw new InvalidOperationException("Expected four talent unlock level checks");
+
 TypeDef mallCommon = client.GetTypes().Single(type => type.FullName == "Assets.Scripts.GameSystem.CMallCommonController");
 MethodDef setMallItem = mallCommon.Methods.Single(method => method.Name == "SetMallItem");
 IMethod unityNotNull = (IMethod)setMallItem.Body.Instructions.First(instruction =>
@@ -318,4 +337,4 @@ void Save(ModuleDef module, string filename)
 Save(client, "Assembly-CSharp.dll");
 Save(firstpass, "Assembly-CSharp-firstpass.dll");
 File.Copy(Path.Combine(source, "Assembly-UnityScript-firstpass.dll"), Path.Combine(output, "Assembly-UnityScript-firstpass.dll"), true);
-Console.WriteLine($"Patched PC endpoint, online authentication, PC bot matches, AI difficulty, 60 FPS ({frameRateSetters} setters) and Vietnamese lookups. Translated {literals} UI literals.");
+Console.WriteLine($"Patched PC endpoint, online authentication, PC bot matches, AI difficulty, talent unlocks ({talentLevelChecks} checks), 60 FPS ({frameRateSetters} setters) and Vietnamese lookups. Translated {literals} UI literals.");

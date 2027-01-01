@@ -46,3 +46,7 @@ export const ALL_SKINS = [
   50700, 50701, 50702, 50703, 50704, 50705, 50800, 50801, 50802, 50803, 50804, 50805,
   51000, 51001, 51002, 51003, 51004, 51005,
 ] as const;
+
+// Highest wAcntLevel among the 10 native SkillUnlock.bytes records.
+// SHA-256 7caa1fe53ecdc49b82b8296143085731db4d82bb6fe2c0c66269eb5a404f7c51.
+export const DEFAULT_TALENT_UNLOCK_LEVEL = 19;

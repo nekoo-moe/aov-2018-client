@@ -32,7 +32,9 @@ APK vẫn dùng armeabi-v7a. Galaxy A12 được kết nối chạy Android 12 v
 
 ## Kiểm chứng
 
-Mười bốn kiểm thử đã qua, bao gồm dashboard React/shadcn, hồ sơ mặc định full quyền sở hữu tướng/trang phục, migration dữ liệu mẫu, hai client mô phỏng tải trận, trao đổi frame và kết thúc trận, đăng nhập, phòng/bot, ghép đội, chat, bạn bè và lưu trữ qua restart. Payload frame của các test là dữ liệu kiểm thử giao thức.
+Mười lăm kiểm thử đã qua, bao gồm dashboard React/shadcn, hồ sơ mặc định full quyền sở hữu tướng/trang phục và phù trợ, nâng cấp tài khoản cũ với tiến độ đã lưu, migration dữ liệu mẫu, hai client mô phỏng tải trận, trao đổi frame và kết thúc trận, đăng nhập, phòng/bot, ghép đội, chat, bạn bè và lưu trữ qua restart. Payload frame của các test là dữ liệu kiểm thử giao thức.
+
+Client đọc talent_unlock_level từ hồ sơ PC. Mặc định 19 mở đủ 10 phép trong SkillUnlock.bytes. Đã thực thi helper sau biên dịch với cả 10 mốc native trên hồ sơ cấp 1, kiểm tra fallback khi thiếu trường và giữ tiến độ cấp cao hơn. Đã đối chiếu bốn điều kiện mở trong CAddSkillSys/CAddSkillView và giữ cách đọc cấp tài khoản ở tiêu đề danh sách. Cần cài APK build mới để áp dụng thay đổi trên thiết bị.
 
 Đóng gói đã đối chiếu CRC và kích thước của 10.726 tài nguyên với APK nguồn, cùng 21 thư viện native ARM32. APK đã kiểm tra chữ ký v1, v2, v3 và zipalign.
 

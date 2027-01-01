@@ -2,7 +2,7 @@ import { mkdirSync } from "node:fs";
 import { dirname } from "node:path";
 import { DatabaseSync, type SQLOutputValue } from "node:sqlite";
 
-import { ALL_HEROES, ALL_SKINS } from "./catalog.js";
+import { ALL_HEROES, ALL_SKINS, DEFAULT_TALENT_UNLOCK_LEVEL } from "./catalog.js";
 
 type Row = Record<string, SQLOutputValue>;
 
@@ -14,6 +14,7 @@ export interface Profile {
   level: number;
   exp: number;
   pvp_level: number;
+  talent_unlock_level: number;
   pvp_exp: number;
   gold: number;
   diamond: number;
@@ -46,6 +47,7 @@ export const STARTER_HEROES = [133, 166, 129, 112, 109, 106] as const;
 export function defaultProfile(uid: number, name: string, username = ""): Profile {
   return {
     uid, obj_id: uid, username, name, level: 1, exp: 0, pvp_level: 1, pvp_exp: 0,
+    talent_unlock_level: DEFAULT_TALENT_UNLOCK_LEVEL,
     gold: 0, diamond: 0, dian_quan: 0, owned_heroes: [...ALL_HEROES], owned_skins: [...ALL_SKINS],
     head_img: 0, head_icon_id: 1, avatar_url: "",
     rank_grade: 1, rank_star: 0, rank_max_grade: 1, wins: 0,
@@ -105,6 +107,7 @@ export class AccountStore {
       const additions = {
         exp: "INTEGER NOT NULL DEFAULT 0",
         pvp_level: "INTEGER NOT NULL DEFAULT 1",
+        talent_unlock_level: "INTEGER NOT NULL DEFAULT " + DEFAULT_TALENT_UNLOCK_LEVEL,
         pvp_exp: "INTEGER NOT NULL DEFAULT 0",
         gold: "INTEGER NOT NULL DEFAULT 0",
         diamond: "INTEGER NOT NULL DEFAULT 0",
@@ -161,6 +164,7 @@ export class AccountStore {
       uid: Number(row.uid), obj_id: Number(row.uid),
       username: String(row.username), name: String(row.name), level: Number(row.level),
       exp: Number(row.exp), pvp_level: Number(row.pvp_level), pvp_exp: Number(row.pvp_exp),
+      talent_unlock_level: Number(row.talent_unlock_level),
       gold: Number(row.gold), diamond: Number(row.diamond), dian_quan: Number(row.dian_quan),
       owned_heroes: JSON.parse(String(row.owned_heroes)) as number[],
       owned_skins: JSON.parse(String(row.owned_skins)) as number[],
@@ -185,8 +189,10 @@ export class AccountStore {
   }
 
   register(username: string, name: string, salt: Buffer, hash: Buffer): Account {
-    this.db.prepare("INSERT INTO accounts(username,name,salt,password_hash,level,owned_heroes,owned_skins) VALUES(?,?,?,?,1,?,?)")
-      .run(username, name, salt, hash, JSON.stringify(ALL_HEROES), JSON.stringify(ALL_SKINS));
+    this.db.prepare(
+      "INSERT INTO accounts(username,name,salt,password_hash,level,owned_heroes,owned_skins,talent_unlock_level) " +
+      "VALUES(?,?,?,?,1,?,?,?)",
+    ).run(username, name, salt, hash, JSON.stringify(ALL_HEROES), JSON.stringify(ALL_SKINS), DEFAULT_TALENT_UNLOCK_LEVEL);
     return this.byUsername(username)!;
   }
 
